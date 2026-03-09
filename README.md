@@ -4,6 +4,8 @@ Aplikasi untuk manajemen video dan customer untuk dapat melihat video melakukan 
 
 ## Quick Demo
 
+![](quick_demo.gif?raw=true)
+
 ## Requirements
 
 - PHP 8.4 or latest
